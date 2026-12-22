@@ -1,4 +1,4 @@
-# hcalendar adapter for icalendar
+# hcalendar parser adapter for icalendar
 
 This is an adapter for icalendar to parse the [hCalendar format][hCalendar-format].
 
@@ -21,7 +21,11 @@ Data can be provided as bytes or string.
 Here, we open the example file and read the content.
 
 ```python
-url = "https://"
+from icalendar_hcalendar_parser import parse
+
+url = "https://raw.githubusercontent.com/PyCalendar/icalendar-hcalendar-parser/refs/heads/main/example.html"
+
+
 ```
 
 [hCalendar-format]: https://microformats.org/wiki/hcalendar

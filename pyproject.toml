@@ -115,17 +115,22 @@ allow-direct-references = true
 [tool.ruff]
 target-version = "py312"
 unsafe-fixes = true
+exclude = [
+    ".claude",
+    ".codex",
+]
 
 [tool.ruff.lint]
 select = ["ALL"]
 ignore = [
-
+    "COM812",
+    "D203",
+    "D212",
 ]
 extend-safe-fixes = [
 ]
 
 [tool.ruff.lint.per-file-ignores]
-
 
 [tool.pytest.ini_options]
 # see https://docs.pytest.org/en/6.2.x/customize.html

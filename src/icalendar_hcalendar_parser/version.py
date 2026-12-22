@@ -1,4 +1,8 @@
-"""Version information on icalendar.
+# SPDX-FileCopyrightText: 2026 Nicco Kunzmann
+#
+# SPDX-License-Identifier: GPL-3.0-only
+
+"""Version information on icalendar_hcalendar_parser.
 
 This module provides a stable interface to the generated :file:`_version.py` file.
 

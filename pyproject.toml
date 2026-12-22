@@ -66,16 +66,17 @@ Funding = "https://opencollective.com/python-icalendar"
 [dependency-groups]
 dev = [
   {include-group = "test"},
-  {include-group = "formatting"},
+  {include-group = "lint"},
 ]
 
 test = [
     "pytest",
 ]
 
-formatting = [
+lint = [
     "ruff==0.15.2", # also update .pre-commit-config.yaml
     "prek",
+    "reuse",
 ]
 
 [tool.hatch.build]
@@ -125,7 +126,7 @@ select = ["ALL"]
 ignore = [
     "COM812",
     "D203",
-    "D212",
+    "D213",
 ]
 extend-safe-fixes = [
 ]

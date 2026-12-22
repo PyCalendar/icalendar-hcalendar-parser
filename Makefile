@@ -18,7 +18,10 @@ sync:  ## Sync package requirements
 clean-python:
 	rm -rf .venv/ uv.lock
 
-
 .PHONY: test
 test: .venv  ## Run code tests and coverage
 	@uv run pytest
+
+.PHONY: reuse
+reuse:  ## Run code reuse checks
+	@uv run reuse lint

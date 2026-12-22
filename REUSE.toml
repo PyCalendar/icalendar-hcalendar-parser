@@ -1,0 +1,13 @@
+version = 1
+
+[[annotations]]
+path = ["CONTRIBUTING.md", "README.md", ".pre-commit-config.yaml", "Makefile", "pyproject.toml", ".gitignore"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Nicco Kunzmnn"
+SPDX-License-Identifier = "GPL-3.0-only"
+
+[[annotations]]
+path = ["AGENTS.md"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "ai-prompt-auto-commit contributors"
+SPDX-License-Identifier = "GPL-3.0-only"

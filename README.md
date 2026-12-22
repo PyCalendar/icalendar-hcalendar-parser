@@ -17,15 +17,22 @@ python3 -m pip install icalendar-hcalendar-parser
 
 ## Usage
 
-Data can be provided as bytes or string.
+Data can be provided as bytes, string or file.
 Here, we open the example file and read the content.
 
 ```python
+from urllib.request import urlopen
 from icalendar_hcalendar_parser import parse
 
+# retrieve an example calendar file
 url = "https://raw.githubusercontent.com/PyCalendar/icalendar-hcalendar-parser/refs/heads/main/example.html"
+file = urlopen(url)
 
+# convert it to a calendar
+calendar = parse(file)
 
+# print the calendar as ICS
+print(calendar.to_ical().decode())
 ```
 
 [hCalendar-format]: https://microformats.org/wiki/hcalendar
